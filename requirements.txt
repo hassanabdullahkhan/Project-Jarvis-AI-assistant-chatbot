@@ -1,0 +1,52 @@
+﻿AI Virtual Assistant (JARVIS) using Python and Ollama
+How to run the project?:
+1. Copy the Project File
+Copy the executable file from the project folder:
+dist/Jarvis_AI_Assistant Application File
+Paste it on the other computer, for example on the Desktop.
+
+
+2. Install Ollama
+Install Ollama on the computer because the assistant uses Ollama as a local AI model.
+After installing Ollama, open PowerShell and run:
+ollama pull llama3.2:3b
+This command downloads the local AI model required by the project.
+
+
+3. Test Ollama Model
+To check if Ollama is working, run:
+ollama run llama3.2:3b
+If the model responds, then Ollama is working correctly.
+To exit Ollama, type:
+/bye
+
+
+4. Enable Microphone Permission
+Make sure microphone permission is enabled:
+Settings → Privacy & Security → Microphone
+Turn on:
+Microphone access
+Let desktop apps access your microphone
+
+
+5. Run the Project
+Double-click the file:
+Jarvis_AI_Assistant.exe
+If Windows shows a warning, click:
+More info → Run anyway
+
+
+6. Use the Assistant
+After the application opens, wait for a few seconds.
+Say:
+Hey Jarvis
+The assistant will activate and reply:
+Yes, I am listening
+Then give a command, such as:
+What is the time?
+Open YouTube
+Open Notepad
+Who is Elon Musk?
+Explain artificial intelligence
+Important Note
+For AI-based answers, Ollama and the llama3.2:3b model must be installed on the computer. Basic commands like opening Notepad, Calculator, or telling time can work without Ollama, but general AI questions require the Ollama model.
