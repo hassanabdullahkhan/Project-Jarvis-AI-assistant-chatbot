@@ -9,3 +9,7 @@ env/
 .idea/
 .vscode/
 *.log
+build/
+dist/
+*.exe
+*.pkg
